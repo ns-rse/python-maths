@@ -91,3 +91,28 @@ def subtract(x: int | float, y: int | float) -> float:
         The result of subtracting `y` from `x`.
     """
     return x - y
+
+
+def square_root(x: int | float) -> float:
+    """
+    Return the square root of a number.
+
+    Parameters
+    ==========
+    x : int | float
+        The number for which you wish to find the square root.
+
+    Returns
+    =======
+    float
+        The square root of x.
+
+    Examples
+    ========
+    >>> from python_math import arithmetic
+    >>> arithmetic.square_root(4)
+        2.0
+    >>> arithmetic.square_root(169)
+        13.0
+    """
+    return x ** (1 / 2)
